@@ -147,30 +147,48 @@ export default function DossierPage() {
         </div>
        
 
-        <div className="relative z-10 flex flex-col justify-center items-center mb-3 gap-2 sm:px-6 md:px-8">
-          <Image
-            src="/assets/freetour_touring_ski_boots_green.png"
-            alt="Green Ski Boot"
-            width={300}
-            height={300}
-            className="
-              object-contain hover:stomp 
-              w-50 sm:w-64 md:w-72 lg:w-80 
-              transition-transform duration-300
-
-            "
-          />
-          <Image
-            src="/assets/red_latex_thong.png"
-            alt="Red Latex Thong"
-            width={300}
-            height={300}
-            className="
-              object-contain hover:twerk 
-              w-60 sm:w-72 md:w-80 lg:w-[420px] 
-              transition-transform duration-300
-            "
-          />
+        <div className="relative z-10 -mx-4 mb-8 sm:-mx-6 md:-mx-12">
+          <div className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-3 md:px-5">
+          <figure className="flex min-w-0 flex-col items-center gap-6">
+            <figcaption className="w-full self-center divide-y divide-gray-300 border border-gray-300 bg-white/40 text-left backdrop-blur-sm md:w-[69%]">
+              <div className="px-3 py-2">
+                <h3 className="text-sm font-bold tracking-wider text-black md:text-base">EXHIBIT A: Green Ski Boots</h3>
+              <p className="mt-1 text-xs italic text-gray-700 md:text-sm">(Not for skiing). <span className="not-italic">💦</span></p>
+              </div>
+              <div className="space-y-2 px-3 py-2 text-[11px] text-gray-600 md:text-[13px]">
+                <p>These are not designed for snow. They are for sacred grounding, mission-grade traction and temple-floor dominance in the Edenic Grid.</p>
+                <p>The ski boots of the Override.</p>
+                <p>DISCLAIMER: Not to be used for plumbing, go karting or moving furniture.</p>
+              </div>
+            </figcaption>
+            <Image
+              src="/assets/freetour_touring_ski_boots_green.png"
+              alt="Green Ski Boot"
+              width={300}
+              height={300}
+              className="object-contain hover:stomp w-50 max-w-full sm:w-64 md:w-72 lg:w-80 transition-transform duration-300"
+            />
+          </figure>
+          <figure className="flex min-w-0 flex-col items-center gap-6">
+            <figcaption className="w-full self-center divide-y divide-gray-300 border border-gray-300 bg-white/40 text-left backdrop-blur-sm md:w-[69%]">
+              <div className="px-3 py-2">
+                <h3 className="text-sm font-bold tracking-wider text-black md:text-base">EXHIBIT B: Red Latex Thong</h3>
+              <p className="mt-1 text-xs italic text-gray-700 md:text-sm">The Queen’s Excalibur.</p>
+              </div>
+              <div className="space-y-2 px-3 py-2 text-[11px] text-gray-600 md:text-[13px]">
+                <p>This is not your average red thong. It is erotic, made from latex, and annointed in the sacred bed chambers by the Queen herself.</p>
+                <p>The thong of Eden. The seal of the Temple. No Babylonian thongs allowed.</p>
+              </div>
+            </figcaption>
+            <Image
+              src="/assets/red_latex_thong.png"
+              alt="Red Latex Thong"
+              width={300}
+              height={300}
+              className="object-contain hover:twerk w-60 max-w-full sm:w-72 md:w-80 lg:w-[420px] transition-transform duration-300"
+            />
+          </figure>
+          </div>
         </div>
 
         <div className="flex justify-center m-2 relative z-10">
@@ -225,7 +243,7 @@ export default function DossierPage() {
 
     </main>
       <div
-        className="relative group w-full max-w-[680px] mx-auto px-4 text-center text-[#4A4545] select-none mt-auto"
+        className="relative group w-full max-w-[680px] mx-auto px-4 text-center text-[#4A4545] select-none mt-1"
         role="button"
         tabIndex={0}
         aria-label="ST69 Footer"

@@ -7,9 +7,9 @@ export default function ProvisionButton() {
   const reduceMotion = useReducedMotion()
   const [active, setActive] = useState(false)
   // Hover border: adjust these values to tune the finishing touch.
-  const borderWidth = 1.7 // pixels
-  const edgeSoftness = 2.2 // blur in pixels; higher = more blended
-  const edgeIntensity = 1.4 // brightness multiplier; 1 = normal
+  const borderWidth = 1.5 // pixels
+  const edgeSoftness = 2.9 // blur in pixels; higher = more blended
+  const edgeIntensity = 1.7 // brightness multiplier; 1 = normal
   const borderDuration = 0.8 // hover fade in/out, in seconds
   const hoverGlowSize = 95 // outer glow blur in pixels; higher = wider
   const hoverGlowSpread = 7 // extra outward reach in pixels

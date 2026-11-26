@@ -82,7 +82,7 @@ export default function ContactPage() {
         <p>For: public-facing channels, broadcast, tactical memetics, media, community flows, movements.</p>
         <br/>
         <p className="font-bold">SEAL Team 69</p>
-          <p>Website</p><p className=""><i>(Not yet finished, lol)</i></p>
+          <p>Website</p><p className=""><i>(The Signal Beacon is now live)</i></p>
           <a href="https://st69.lol" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">st69.lol</a>
           <p>X</p>
           <a href="https://x.com/st69lol" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">@st69lol</a>
