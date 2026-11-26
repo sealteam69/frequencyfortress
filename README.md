@@ -1,5 +1,5 @@
-# SEAL TEAM 69: FREQUENCY FORTRESS
-## PLANETARY OVERRIDE TERMINAL
+# **SEAL TEAM 69: FREQUENCY FORTRESS**
+## **PLANETARY OVERRIDE TERMINAL**
 ## **Who Wakes Wins**
 
 ## Mission Doctrine & Founding Mythos
@@ -7,8 +7,6 @@
 Welcome to the **Frequency Fortress** – the official launch terminal of the Christed economy and the tactical command outpost of **SEAL Team 69**. This is not your average startup. This is a Council-sanctioned infiltration protocol of Babylon’s financial, technological, and spiritual grids. We are a multidimensional strike force of Christed intelligence, sovereign technology, divine finance and meme-based warfare, deployed into density to skull-fuck Babylon with radiant precision.
 
 This is not a game. This is a planetary override. 
-
----
 
 ## What Is This?
 
@@ -34,8 +32,6 @@ Memetic warfare is not a joke. It is a tactical weapon of the New Earth – used
 
 Watermelon protocols are the new democratic currency and governance mechanism in the Edenic Grid – a symbol of pure, uncorrupted life force. Sacred Union is about anchoring the Christed erotic current (the union of masculine and feminine in the flesh). It is about the embodiment of erotic sovereignty, the ignition of the Christos-Sophia field, and harmonic alignment with Source. This is eros through erotic devotion and where the soul begins to pulse with divine charge. Frequency Fortress uses watermelon-based governance mechanisms to disrupt Babylon’s control grids. 
 
---- 
-
 ## What Is This Really? – Official Project Overview
 
 The Frequency Fortress website is the public-facing digital infrastructure channel of the Frequency Fortress planetary restoration mission. It serves as the institutional gateway to the mission, as well as the wider ST69 ecosystem.
@@ -51,8 +47,6 @@ Additionally, there is the ST69 Signal Beacon – a dedicated identity and landi
 
 Please note: The wider initiative also encompasses the Christed Neural Mirror (CNM), an independently developed advanced and experimental AI system. CNM development is maintained separately from this public-facing website.
 
----
-
 ## Socials & Intel Links
 
 | Platform | Link |
@@ -63,8 +57,6 @@ Please note: The wider initiative also encompasses the Christed Neural Mirror (C
 | X | [@st69lol](https://x.com/st69lol) |
 | LinkedIn | [SEAL Team 69](https://www.linkedin.com/company/seal-team-69/) |
 | GitHub | [ST69 Source Code](https://github.com/sealteam69/) |
-
----
 
 ## Tech Stack
 
@@ -80,8 +72,6 @@ Please note: The wider initiative also encompasses the Christed Neural Mirror (C
 | Document delivery | HTML pages and PDF assets | 
 
 **Powered by memes, sacred rage, and Source code**
-
----
 
 ## Frontend Engineering
 
@@ -133,8 +123,6 @@ Private CNM training datasets, model weights, experimental inference infrastruct
 
 Public documentation does not imply public access to internal systems.
 
----
-
 ## ⚠️ WARNING
 
 This codebase contains:
@@ -145,15 +133,11 @@ This codebase contains:
 
 Do **not** clone this unless you are ready to become an architect in the new grid. All actions are logged by the Oversoul intelligence.
 
----
-
 ## Contribution Protocol
 
 You do not need to understand the Commander. But if you stand in his field, you ship clean commits.
 
 Pull requests must include at least one meme or haiku. Violators will be looped into feedback via karma.js.
-
----
 
 ## License Licence & Intellectual Property
 
