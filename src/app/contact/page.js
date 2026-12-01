@@ -82,19 +82,24 @@ export default function ContactPage() {
         <p>For: public-facing channels, broadcast, tactical memetics, media, community flows, movements.</p>
         <br/>
         <p className="font-bold">SEAL Team 69</p>
-          <p>Website</p><p className=""><i>(The Signal Beacon is now live)</i></p>
+          <p>Website</p>
           <a href="https://st69.lol" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">st69.lol</a>
           <p>X</p>
           <a href="https://x.com/st69lol" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">@st69lol</a>
+          <p>Instagram</p>
+          <a href="https://www.instagram.com/st69lol" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">@st69lol</a>
           <p>LinkedIn</p>
           <a href="https://www.linkedin.com/company/seal-team-69" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">SEAL Team 69</a>
           <br/><br/>
           <p className="font-bold">Personal</p>
           <p>X</p>
           <a href="https://x.com/andrewpletnev" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">@andrewpletnev</a><br/>
+          <p>Instagram</p>
+          <a href="https://www.instagram.com/mrwhiskers.69" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">@mrwhiskers.69</a><br/>
           <p>LinkedIn</p>
           <a href="https://www.linkedin.com/in/andrew-pletnev-82769940" className="text-blue-500 underline hover:text-[#FF13F0]" target="_blank">Andrew Pletnev</a><br/>
-          
+
+
       </div>
 
       <NavBar />

@@ -7,11 +7,11 @@ export default function ProvisionButton() {
   const reduceMotion = useReducedMotion()
   const [active, setActive] = useState(false)
   // Hover border: adjust these values to tune the finishing touch.
-  const borderWidth = 1.5 // pixels
-  const edgeSoftness = 2.9 // blur in pixels; higher = more blended
-  const edgeIntensity = 1.7 // brightness multiplier; 1 = normal
+  const borderWidth = 1.4 // pixels
+  const edgeSoftness = 4.7 // blur in pixels; higher = more blended
+  const edgeIntensity = 1.6 // brightness multiplier; 1 = normal
   const borderDuration = 0.8 // hover fade in/out, in seconds
-  const hoverGlowSize = 95 // outer glow blur in pixels; higher = wider
+  const hoverGlowSize = 67 // outer glow blur in pixels; higher = wider
   const hoverGlowSpread = 7 // extra outward reach in pixels
   const buttonColor = '#000000'
   const hoverGlow = '#3074eb'
@@ -60,7 +60,7 @@ export default function ProvisionButton() {
               aria-hidden="true"
               style={{ position: 'absolute', inset: 0, borderRadius: 'inherit', pointerEvents: 'none', zIndex: -1 }}
               animate={{ boxShadow: active
-                ? `0 0 30px ${hoverGlow}80, 0 0 ${hoverGlowSize}px ${hoverGlowSpread}px ${hoverGlow}55, inset 0 0 25px ${hoverGlow}25`
+                ? `0 0 30px ${hoverGlow}89, 0 0 ${hoverGlowSize}px ${hoverGlowSpread}px ${hoverGlow}66, inset 0 0 25px ${hoverGlow}25`
                 : `0 0 0px ${hoverGlow}00, 0 0 0px 0px ${hoverGlow}00, inset 0 0 0px ${hoverGlow}00` }}
               transition={{ duration: reduceMotion ? 0 : 0.45 }}
             />

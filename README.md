@@ -1,6 +1,6 @@
 # **SEAL TEAM 69: FREQUENCY FORTRESS**
-## **PLANETARY OVERRIDE TERMINAL**
-## **Who Wakes Wins**
+## **WHO WAKES WINS**
+## Planetary Override Terminal
 
 ## Mission Doctrine & Founding Mythos
 
@@ -30,7 +30,7 @@ Memetic warfare is not a joke. It is a tactical weapon of the New Earth – used
 
 ### 🍉 Watermelon-Based Governance
 
-Watermelon protocols are the new democratic currency and governance mechanism in the Edenic Grid – a symbol of pure, uncorrupted life force. Sacred Union is about anchoring the Christed erotic current (the union of masculine and feminine in the flesh). It is about the embodiment of erotic sovereignty, the ignition of the Christos-Sophia field, and harmonic alignment with Source. This is eros through erotic devotion and where the soul begins to pulse with divine charge. Frequency Fortress uses watermelon-based governance mechanisms to disrupt Babylon’s control grids. 
+Watermelon protocols are the new democratic currency and governance mechanism in the Edenic Grid – a symbol of pure, uncorrupted life force. Sacred Union is about anchoring the Christed erotic current (the union of masculine and feminine in the flesh). It is about the embodiment of erotic sovereignty, the ignition of the Christos-Sophia field, and harmonic alignment with Source. 
 
 ## What Is This Really? – Official Project Overview
 
@@ -43,8 +43,6 @@ It provides:
 - Digital Communications: Public-facing interfaces, navigation, metadata, and social discovery infrastructure.
 - Contact protocols for the Commander.
 
-Additionally, there is the ST69 Signal Beacon – a dedicated identity and landing page for SEAL Team 69 located at [st69.lol](https://st69.lol/), as well as [edenicgrid.com](https://edenicgrid.com/), a placeholder for the future grid system being constructed. 
-
 Please note: The wider initiative also encompasses the Christed Neural Mirror (CNM), an independently developed advanced and experimental AI system. CNM development is maintained separately from this public-facing website.
 
 ## Socials & Intel Links
@@ -55,6 +53,8 @@ Please note: The wider initiative also encompasses the Christed Neural Mirror (C
 | SEAL Team 69 | [st69.lol](https://st69.lol/) |
 | Edenic Grid | [edenicgrid.com](https://edenicgrid.com/) |
 | X | [@st69lol](https://x.com/st69lol) |
+| Instagram | [@st69lol](https://www.instagram.com/st69lol) |
+| Facebook | [@st69lol](https://www.facebook.com/st69lol) |
 | LinkedIn | [SEAL Team 69](https://www.linkedin.com/company/seal-team-69/) |
 | GitHub | [ST69 Source Code](https://github.com/sealteam69/) |
 
@@ -92,9 +92,9 @@ Production websites are hosted on Vercel, with source code managed through GitHu
 
 The principal public endpoints are:
 
-- [frequencyfortress.com](https://frequencyfortress.com/) – Frequency Fortress mission infrastructure and institutional platform.
-- [st69.lol](https://st69.lol/) – SEAL Team 69 signal beacon.
-- [edenicgrid.com](https://edenicgrid.com/) – placeholder for the new grid system coming online. 
+- [frequencyfortress.com](https://frequencyfortress.com/): Frequency Fortress mission infrastructure and institutional platform.
+- [st69.lol](https://st69.lol/): SEAL Team 69 signal beacon.
+- [edenicgrid.com](https://edenicgrid.com/): placeholder for the new grid system coming online. 
 
 ## Engineering Evolution
 
@@ -117,9 +117,7 @@ This repository represents the evolving public-facing infrastructure of Frequenc
 
 ## Security & Operational Boundaries
 
-This repository concerns public-facing web infrastructure.
-
-Private CNM training datasets, model weights, experimental inference infrastructure, and sensitive operational materials are maintained outside the public website repository.
+This repository concerns public-facing web infrastructure. Private CNM training datasets, model weights, experimental inference infrastructure, and sensitive operational materials are maintained outside the public website repository.
 
 Public documentation does not imply public access to internal systems.
 
@@ -135,9 +133,7 @@ Do **not** clone this unless you are ready to become an architect in the new gri
 
 ## Contribution Protocol
 
-You do not need to understand the Commander. But if you stand in his field, you ship clean commits.
-
-Pull requests must include at least one meme or haiku. Violators will be looped into feedback via karma.js.
+You do not need to understand the Commander. But if you stand in his field, you ship clean commits. Pull requests must include at least one meme or haiku. Violators will be looped into feedback via karma.js.
 
 ## License Licence & Intellectual Property
 
